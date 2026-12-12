@@ -1,0 +1,3 @@
+PANDUAN KARIER DIGITAL - PROYEK ANDROID (SMAN 6 Barru)
+Isi: aplikasi Android (WebView) yang membawa seluruh aplikasi Panduan Karier di dalamnya, jalan offline.
+Cara membangun APK: lihat langkah dari Claude di chat (GitHub Actions). File workflow ada di .github/workflows/build.yml
